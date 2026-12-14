@@ -1,0 +1,6 @@
+{
+  "name": "Подорожуємо",
+  "description": "Туристичний гід Україною та цікавими місцями світу з інтерактивною картою, маршрутами та порадами для мандрівників.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
